@@ -1,0 +1,22 @@
+{
+  "name": "china-business-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for querying Chinese business data",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "china",
+    "business",
+    "company",
+    "data"
+  ],
+  "license": "MIT"
+}
